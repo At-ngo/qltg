@@ -515,9 +515,9 @@
   }
 }
 
-/* ---- Pull-to-refresh visual hint ---- */
+/* ---- Scrollable Container ---- */
 .viewer-container {
-  overscroll-behavior-y: contain;
+  overflow-y: auto;
 }
 
 /* ---- Saving indicator ---- */
